@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A lush green field under a clear blue sky, representing agriculture.",
+      "imageUrl": "https://images.unsplash.com/photo-1509218541462-aa68e407d0ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmVlbiUyMGZpZWxkfGVufDB8fHx8MTc3MDkyNzQyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green field"
+    },
+    {
+      "id": "login-background",
+      "description": "Sunlight filtering through corn stalks in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1567547921486-f280c2f53b5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3JuJTIwZmllbGR8ZW58MHx8fHwxNzcwODcxMjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn field"
+    },
+    {
+      "id": "wheat-field",
+      "description": "Golden wheat field ready for harvest.",
+      "imageUrl": "https://images.unsplash.com/photo-1596967302183-e9a3775a75ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hlYXQlMjBmaWVsZHxlbnwwfHx8fDE3NzA5MjM0NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wheat field"
+    },
+    {
+      "id": "rice-paddy",
+      "description": "Lush green rice paddy terraces.",
+      "imageUrl": "https://images.unsplash.com/photo-1658898359527-f799c7784c8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyaWNlJTIwcGFkZHl8ZW58MHx8fHwxNzcwOTg2ODY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rice paddy"
+    },
+    {
+      "id": "corn-field",
+      "description": "A field of tall corn plants.",
+      "imageUrl": "https://images.unsplash.com/photo-1567547921486-f280c2f53b5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3JuJTIwZmllbGR8ZW58MHx8fHwxNzcwODcxMjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn field"
+    },
+    {
+      "id": "sugarcane-field",
+      "description": "A dense plantation of sugarcane.",
+      "imageUrl": "https://picsum.photos/seed/agri6/600/400",
+      "imageHint": "sugarcane plantation"
+    },
+    {
+      "id": "cotton-field",
+      "description": "Cotton bolls on a plant in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1502395809857-fd80069897d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3R0b24lMjBmaWVsZHxlbnwwfHx8fDE3NzA5NjgwNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cotton field"
+    }
+  ]
 }
