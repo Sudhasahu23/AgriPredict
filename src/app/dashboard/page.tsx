@@ -1,8 +1,30 @@
+"use client";
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { BarChart, DollarSign, LineChart, List } from "lucide-react";
+import { db } from "@/lib/firebase";
+import { collection, addDoc } from "firebase/firestore";
 
 export default function DashboardPage() {
+
+  async function addData() {
+    try {
+      const docRef = await addDoc(collection(db, "test"), {
+        name: "Farmer John",
+        crop: "Wheat",
+        createdAt: new Date(),
+      });
+
+      console.log("Added:", docRef.id);
+      alert("Data added!");
+    } catch (error) {
+      console.error(error);
+      alert("Error adding data");
+    }
+  }
+
   return (
+
     <div className="grid gap-6">
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
         <Card>
@@ -54,6 +76,12 @@ export default function DashboardPage() {
             <p className="text-muted-foreground">Charts and history table will be displayed here.</p>
         </CardContent>
       </Card>
-    </div>
+      <button 
+  onClick={addData}
+  className="bg-green-600 text-white px-4 py-2 rounded"
+>
+  Add Test Data
+</button>
+</div>
   );
 }

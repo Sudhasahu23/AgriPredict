@@ -3,12 +3,13 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
-  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
-  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
-  storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
-  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
-  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
+  apiKey: "AIzaSyD8VfGK_aJuDCMJqXHtmKnvIbShuWjsF8E",
+  authDomain: "agripredict-1b9cb.firebaseapp.com",
+  projectId: "agripredict-1b9cb",
+  storageBucket: "agripredict-1b9cb.firebasestorage.app",
+  messagingSenderId: "699801323303",
+  appId: "1:699801323303:web:8fa1a5dec20d7a849ecb02",
+  measurementId: "G-TKGB0DT4NE"
 };
 
 // Initialize Firebase
